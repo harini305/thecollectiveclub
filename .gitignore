@@ -1,0 +1,7 @@
+node_modules
+.next
+docs/
+design-backups/
+*.log
+.env*
+.vercel
